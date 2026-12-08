@@ -28,3 +28,4 @@ firebase deploy    # if you use Firebase Hosting (firebase init hosting, public 
 - Salaries live in a separate admin-only collection, so employees can never read them.
 - Office hours 11:00 AM – 6:00 PM, Saturday and Sunday off. Check-in after 11:30 is **late**; every 5 lates in a month deducts 1 day's pay.
 - Other pay rules (divisor 26, 7-hour shift for overtime, 2x overtime) are in `RULES` in `src/utils.ts`.
+- The interface uses a light theme regardless of the device's color-scheme preference.
