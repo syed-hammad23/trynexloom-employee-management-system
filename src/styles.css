@@ -5,6 +5,12 @@ body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.5 Inter,system-u
 h1{font-size:24px;margin:0;letter-spacing:-.02em}h2{margin:6px 0;letter-spacing:-.01em}h3{margin:0 0 12px;font-size:15px}
 p{margin:0}.muted{color:var(--mut)}.tiny{font-size:12px}small{font-size:12px;display:block}
 .splash{display:grid;place-items:center;height:100vh;color:var(--mut)}
+.config-error{min-height:100vh;display:grid;place-items:center;padding:24px;background:var(--bg);color:var(--ink)}
+.config-error section{width:100%;max-width:640px;padding:28px;background:var(--card);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--sh)}
+.config-error h1{margin-bottom:12px}
+.config-error p{margin:12px 0;color:var(--mut)}
+.config-error ul{padding-left:22px;line-height:1.9}
+.config-error code{padding:2px 6px;border-radius:5px;background:var(--line);font-size:13px}
 .shell{display:grid;grid-template-columns:248px 1fr;min-height:100vh}
 .side{background:var(--side);color:#cbd5e1;padding:18px 14px;display:flex;flex-direction:column;position:sticky;top:0;height:100vh}
 .brand{display:flex;gap:10px;align-items:center;padding:4px 8px 18px}.brand b{color:#fff;display:block;font-size:15px}.brand small{color:#94a3b8}

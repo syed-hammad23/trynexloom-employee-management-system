@@ -7,6 +7,7 @@ React + TypeScript + Zustand frontend, Firebase (Auth + Firestore) backend.
 2. **Authentication → Sign-in method**: enable *Email/Password*.
 3. **Firestore Database**: create a database, then paste `firestore.rules` into the Rules tab and publish.
 4. **Project settings → Your apps → Web app**: copy the config values into a `.env` file (see `.env.example`).
+5. For GitHub Pages, add each `.env` key as a repository Actions secret under **Settings → Secrets and variables → Actions**, then rerun **Deploy to GitHub Pages**.
 
 ## 2. Create the admin (one time)
 1. Firebase console → Project settings → Service accounts → *Generate new private key*. Save the file as `serviceAccountKey.json` in the project root (never commit it).
